@@ -5,8 +5,6 @@ MKS PWC can achieve power continued to play, automatically turning off after the
 
 # Dimensions
 
-# Board wiring diagram
-
 # Parameter
 - Ac input voltage:85v/ac-265v/ac
 - Logic input voltage:3.3v-5v
@@ -14,12 +12,13 @@ MKS PWC can achieve power continued to play, automatically turning off after the
 - Support power outage detection,achieve power continued to play
 - Work with:motherboard+mks tft series,or only mks robin nano/robin2
 
-# On Robin Nano or Robin2
+# Board wiring diagram
+## Robin series board
 - Robin Nano and PWC wiring diagram
 
 - config setting
 
-# On 2560 board
+## Arduino aeries board
 - Gen board and PWC wiring diagram
 
 - Marlin configuration.h setting
